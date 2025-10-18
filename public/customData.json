@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1001",
+    "title": "Login Issue on Dashboard",
+    "description": "Customer unable to log into their dashboard due to invalid session token.",
+    "customer": "John Carter",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-10-01T09:24:00Z"
+  },
+  {
+    "id": "1002",
+    "title": "Payment Not Reflecting",
+    "description": "Payment completed successfully, but order status still shows pending.",
+    "customer": "Sarah Ahmed",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-09-30T12:10:00Z"
+  },
+  {
+    "id": "1003",
+    "title": "Email Notifications Not Received",
+    "description": "Customer reports not receiving any email updates after ticket submission.",
+    "customer": "Liam Brown",
+    "priority": "Low",
+    "status": "Closed",
+    "createdAt": "2025-09-28T15:42:00Z"
+  },
+  {
+    "id": "1004",
+    "title": "Slow Website Loading",
+    "description": "Website taking over 10 seconds to load on mobile devices.",
+    "customer": "Olivia Chen",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-10-02T08:35:00Z"
+  },
+  {
+    "id": "1005",
+    "title": "Unable to Reset Password",
+    "description": "Password reset link not working; redirects to 404 page.",
+    "customer": "Michael Smith",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-09-29T18:20:00Z"
+  },
+  {
+    "id": "1006",
+    "title": "Broken Image on Product Page",
+    "description": "One of the product images on the main catalog page is not loading.",
+    "customer": "Emma Wilson",
+    "priority": "High",
+    "status": "Resolved",
+    "createdAt": "2025-10-03T11:50:00Z"
+  },
+  {
+    "id": "1007",
+    "title": "App Crashes After Update",
+    "description": "Mobile app crashes immediately after installing the latest version.",
+    "customer": "Noah Johnson",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-10-05T06:15:00Z"
+  },
+  {
+    "id": "1008",
+    "title": "Refund Request Not Processed",
+    "description": "Customer applied for refund 10 days ago, no confirmation received yet.",
+    "customer": "Sophia Davis",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-09-27T14:00:00Z"
+  },
+  {
+    "id": "1009",
+    "title": "Incorrect Invoice Sent",
+    "description": "Invoice total does not match the amount shown on checkout page.",
+    "customer": "Ethan Lee",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-09-26T10:55:00Z"
+  },
+  {
+    "id": "1010",
+    "title": "Feature Request: Dark Mode",
+    "description": "Customer suggests adding dark mode option for better accessibility.",
+    "customer": "Ava Martinez",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-09-25T09:30:00Z"
+  }
+]
